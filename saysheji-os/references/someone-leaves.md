@@ -39,7 +39,7 @@ It prints the whole day in order and changes nothing: section A (this part), the
 3. **In Lark, by hand:** take them out of the management group and out of every group a Gate bot lives in.
 4. **The Chief's Session:** `python3 <org> people-remove --state <state> --name "<Name>"`. On Pro, take them out of the Data Hub's role (Advanced permissions).
 5. **Their Duties:** each Confirmer or Backup confirmer Duty in the Machine Registry, and each Approver, Backup approver or Data Owner Duty in the Table Registry, goes to someone the Chief names. For a Watcher the new Confirmer is added again with it (`add-a-watcher.md`), then the leaver's login is deleted in Part 2.
-6. **Their knowledge topics**, if the knowledge map names them: move each to someone else (`my-second-brain`'s `saysheji-os-knowledge-map` skill).
+6. **Their knowledge topics**, if the knowledge map names them: move each to someone else (`my-second-brain`'s `boss-pa-knowledge-map` skill).
 
 ## Part 2. The logins, and a Lead's export, the same day
 

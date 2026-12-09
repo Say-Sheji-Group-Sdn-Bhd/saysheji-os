@@ -456,7 +456,7 @@ def print_leave(p):
         a.append("Their Duty %s of %s (%s): the Chief names someone else in the %s%s." % (
             s_["seat"], s_["row"], s_["kind"], s_["registry"],
             "; add the Watcher again with them (add-a-watcher.md), then their stored login is deleted in B" if s_["kind"] == "Watcher" else ""))
-    a.append("If the knowledge map names them for a topic, move each topic to someone else (my-second-brain's saysheji-os-knowledge-map skill).")
+    a.append("If the knowledge map names them for a topic, move each topic to someone else (my-second-brain's boss-pa-knowledge-map skill).")
     for i, x in enumerate(a, 1):
         w("  %d. %s\n" % (i, x))
     w("\nB. On the company computer, as the bot user, the same day:\n")
